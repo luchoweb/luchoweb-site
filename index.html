@@ -8,11 +8,16 @@
     <meta name="description"
         content="Convierto ideas en productos reales en poco tiempo. Líder técnico con IA en producción: resuelvo el problema de fondo y gestiono equipo, recursos y tiempos para que el producto salga." />
     <meta name="keywords"
-        content="IA en producción, líder técnico, de idea a producto, desarrollo de productos digitales, inteligencia artificial aplicada, MVP, gestión de equipos de tecnología, Colombia" />
+        content="IA en producción, líder técnico, de idea a producto, desarrollo de productos digitales, inteligencia artificial aplicada, MVP, gestión de equipos de tecnología, libros de IA, Colombia" />
     <meta name="content-language" content="es-CO" />
     <meta name="author" content="Lucho Web" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#020617" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="application-name" content="Lucho Web" />
+    <meta name="apple-mobile-web-app-title" content="Lucho Web" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
@@ -20,36 +25,150 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="canonical" href="https://luchoweb.dev/" />
+    <link rel="author" href="https://luchoweb.dev/" />
 
-    <meta property="og:type" content="website" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Lucho Web" />
     <meta property="og:locale" content="es_CO" />
     <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:title" content="Lucho Web | Líder técnico que lleva la IA a producción" />
     <meta property="og:description"
         content="Convierto ideas en productos reales en poco tiempo. Líder técnico con IA en producción: resuelvo el problema de fondo y gestiono equipo, recursos y tiempos para que el producto salga." />
     <meta property="og:url" content="https://luchoweb.dev/" />
-    <meta property="og:image" content="https://luchoweb.dev/me-site.jpeg" />
+    <meta property="og:image" content="https://luchoweb.dev/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://luchoweb.dev/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lucho Web: líder técnico que convierte ideas en productos reales con IA en producción" />
+    <meta property="profile:first_name" content="Lucho" />
+    <meta property="profile:username" content="luchoweb" />
 
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Lucho Web | Líder técnico que lleva la IA a producción" />
     <meta name="twitter:description"
         content="Convierto ideas en productos reales en poco tiempo. Líder técnico con IA en producción: resuelvo el problema de fondo y gestiono equipo, recursos y tiempos para que el producto salga." />
-    <meta name="twitter:image" content="https://luchoweb.dev/me-site.jpeg" />
+    <meta name="twitter:image" content="https://luchoweb.dev/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Lucho Web: líder técnico que convierte ideas en productos reales con IA en producción" />
     <link rel="preload" as="image" href="/me-site.jpeg" fetchpriority="high" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Lucho Web",
-        "url": "https://luchoweb.dev/",
-        "description": "Liderazgo técnico y de producto: ideas convertidas en productos reales, con IA en producción.",
-        "inLanguage": "es-CO",
-        "sameAs": [
-          "https://www.linkedin.com/in/luchowebdev",
-          "https://github.com/luchoweb",
-          "https://www.tiktok.com/@luchoweb.dev",
-          "https://www.amazon.com/author/luchoweb"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://luchoweb.dev/#website",
+            "url": "https://luchoweb.dev/",
+            "name": "Lucho Web",
+            "description": "Convierto ideas en productos reales en poco tiempo. Líder técnico con IA en producción: resuelvo el problema de fondo y gestiono equipo, recursos y tiempos para que el producto salga.",
+            "inLanguage": ["es-CO", "en"],
+            "publisher": { "@id": "https://luchoweb.dev/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://luchoweb.dev/#webpage",
+            "url": "https://luchoweb.dev/",
+            "name": "Lucho Web | Líder técnico que lleva la IA a producción",
+            "description": "Convierto ideas en productos reales en poco tiempo. Líder técnico con IA en producción: resuelvo el problema de fondo y gestiono equipo, recursos y tiempos para que el producto salga.",
+            "inLanguage": "es-CO",
+            "isPartOf": { "@id": "https://luchoweb.dev/#website" },
+            "about": { "@id": "https://luchoweb.dev/#person" },
+            "mainEntity": { "@id": "https://luchoweb.dev/#person" },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://luchoweb.dev/og-image.jpg",
+              "width": 1200,
+              "height": 630
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://luchoweb.dev/#person",
+            "name": "Lucho Web",
+            "alternateName": "Lucho",
+            "url": "https://luchoweb.dev/",
+            "image": "https://luchoweb.dev/me-site.jpeg",
+            "jobTitle": "Líder técnico y de producto",
+            "description": "Líder técnico con más de 14 años construyendo software y experiencia llevando IA a producción. Autor de libros sobre IA y desarrollo de software publicados en Amazon.",
+            "knowsAbout": [
+              "Inteligencia artificial aplicada",
+              "IA en producción",
+              "Liderazgo técnico",
+              "Desarrollo de productos digitales",
+              "Gestión de proyectos de software",
+              "Scrum"
+            ],
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Software Project Leader Professional Certification (SPLPC™)",
+                "credentialCategory": "certification",
+                "recognizedBy": { "@type": "Organization", "name": "Certiprof" }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Scrum Foundation Professional Certificate (SFPC™)",
+                "credentialCategory": "certification",
+                "recognizedBy": { "@type": "Organization", "name": "Certiprof" }
+              }
+            ],
+            "address": { "@type": "PostalAddress", "addressCountry": "CO" },
+            "sameAs": [
+              "https://www.linkedin.com/in/luchowebdev",
+              "https://github.com/luchoweb",
+              "https://www.tiktok.com/@luchoweb.dev",
+              "https://www.amazon.com/author/luchoweb"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://luchoweb.dev/#service",
+            "name": "Lucho Web",
+            "url": "https://luchoweb.dev/",
+            "image": "https://luchoweb.dev/og-image.jpg",
+            "logo": "https://luchoweb.dev/icon-512.png",
+            "description": "Liderazgo técnico y de producto: ideas convertidas en productos reales, con IA en producción.",
+            "founder": { "@id": "https://luchoweb.dev/#person" },
+            "areaServed": "Worldwide",
+            "availableLanguage": ["es", "en"],
+            "address": { "@type": "PostalAddress", "addressCountry": "CO" },
+            "sameAs": [
+              "https://www.linkedin.com/in/luchowebdev",
+              "https://github.com/luchoweb",
+              "https://www.tiktok.com/@luchoweb.dev",
+              "https://www.amazon.com/author/luchoweb"
+            ]
+          },
+          {
+            "@type": "Book",
+            "@id": "https://luchoweb.dev/#book-ia-que-factura",
+            "name": "IA que factura",
+            "author": { "@id": "https://luchoweb.dev/#person" },
+            "inLanguage": "es",
+            "image": "https://luchoweb.dev/books/ia-que-factura.webp",
+            "url": "https://a.co/d/00NcNk6a"
+          },
+          {
+            "@type": "Book",
+            "@id": "https://luchoweb.dev/#book-potencia-tu-talento-con-ia",
+            "name": "Potencia tu talento con IA",
+            "author": { "@id": "https://luchoweb.dev/#person" },
+            "inLanguage": "es",
+            "image": "https://luchoweb.dev/books/potencia-tu-talento-con-ia.webp",
+            "url": "https://a.co/d/0eTHMyhb"
+          },
+          {
+            "@type": "Book",
+            "@id": "https://luchoweb.dev/#book-understanding-your-programmer",
+            "name": "Understanding your programmer",
+            "author": { "@id": "https://luchoweb.dev/#person" },
+            "inLanguage": "en",
+            "image": "https://luchoweb.dev/books/understanding-your-programmer.webp",
+            "url": "https://www.amazon.com/dp/B0HSS5Y3D8"
+          }
         ]
       }
     </script>
