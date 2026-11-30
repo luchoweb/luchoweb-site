@@ -35,12 +35,24 @@
     "secondaryCta": "Ver cómo trabajo",
     "imageAlt": "Retrato de Lucho, líder técnico y de producto",
     "certsLabel": "Certificaciones",
-    "certs": ["Software Project Leader Professional Certification (SPLPC™) · Certiprof", "Scrum Foundation Professional Certificate (SFPC™) · Certiprof"],
+    "certs": [
+      "Software Project Leader Professional Certification (SPLPC™) · Certiprof",
+      "Scrum Foundation Professional Certificate (SFPC™) · Certiprof"
+    ],
     "proofLabel": "En resumen",
     "proof": [
-      { "value": "{{years}}+", "label": "años construyendo y liderando software" },
-      { "value": "IA", "label": "en producción, no en demos" },
-      { "value": "1", "label": "responsable de punta a punta: idea, equipo y entrega" }
+      {
+        "value": "{{years}}+",
+        "label": "años construyendo y liderando software"
+      },
+      {
+        "value": "IA",
+        "label": "en producción, no en demos"
+      },
+      {
+        "value": "1",
+        "label": "responsable de punta a punta: idea, equipo y entrega"
+      }
     ]
   },
   "shift": {
@@ -48,9 +60,19 @@
     "title": "La IA no es el producto. El problema resuelto sí.",
     "intro": "Cualquiera puede conectar un modelo de IA a una app. Lo difícil es decidir qué construir, qué dejar por fuera y cómo llegar a producción con el equipo y el presupuesto que existen.",
     "toolsLabel": "Los medios",
-    "tools": ["Modelos de IA y agentes", "Código y arquitectura", "Nube y automatización", "Datos e integraciones"],
+    "tools": [
+      "Modelos de IA y agentes",
+      "Código y arquitectura",
+      "Nube y automatización",
+      "Datos e integraciones"
+    ],
     "outcomeLabel": "Lo que realmente entrego",
-    "outcome": ["Un problema real resuelto", "Un producto en manos de usuarios", "Un equipo enfocado y sin bloqueos", "Tiempos y presupuesto bajo control"]
+    "outcome": [
+      "Un problema real resuelto",
+      "Un producto en manos de usuarios",
+      "Un equipo enfocado y sin bloqueos",
+      "Tiempos y presupuesto bajo control"
+    ]
   },
   "value": {
     "eyebrow": "Por qué yo",
@@ -107,10 +129,22 @@
     "title": "Una demo impresiona. Un producto en producción responde.",
     "subtitle": "La diferencia entre un experimento con IA y un producto confiable está en lo que no se ve en la demo. Eso es lo que cuido.",
     "items": [
-      { "title": "Calidad medible", "desc": "Evaluaciones y casos de prueba para saber si la IA responde bien antes y después de cada cambio." },
-      { "title": "Costos bajo control", "desc": "El modelo adecuado para cada tarea y un consumo que se mide, para que el producto sea rentable." },
-      { "title": "Seguridad y datos", "desc": "Datos protegidos, permisos claros y límites definidos sobre lo que la IA puede hacer." },
-      { "title": "Personas en el circuito", "desc": "La IA asiste y automatiza; las decisiones críticas siguen teniendo un responsable humano." }
+      {
+        "title": "Calidad medible",
+        "desc": "Evaluaciones y casos de prueba para saber si la IA responde bien antes y después de cada cambio."
+      },
+      {
+        "title": "Costos bajo control",
+        "desc": "El modelo adecuado para cada tarea y un consumo que se mide, para que el producto sea rentable."
+      },
+      {
+        "title": "Seguridad y datos",
+        "desc": "Datos protegidos, permisos claros y límites definidos sobre lo que la IA puede hacer."
+      },
+      {
+        "title": "Personas en el circuito",
+        "desc": "La IA asiste y automatiza; las decisiones críticas siguen teniendo un responsable humano."
+      }
     ]
   },
   "fit": {
@@ -127,9 +161,15 @@
     "title": "Lo que aprendí, también por escrito",
     "subtitle": "Libros publicados en Amazon: dos sobre cómo usar la IA para lograr resultados reales y una guía (en inglés) para entender a los programadores de tu vida.",
     "items": [
-      { "title": "IA que factura" },
-      { "title": "Potencia tu talento con IA" },
-      { "title": "Understanding your programmer" }
+      {
+        "title": "IA que factura"
+      },
+      {
+        "title": "Potencia tu talento con IA"
+      },
+      {
+        "title": "Understanding your programmer"
+      }
     ],
     "byline": "Ver en Amazon",
     "cta": "Ver mi perfil de autor en Amazon"
@@ -165,12 +205,53 @@
   },
   "footer": {
     "tagline": "Ideas convertidas en productos reales, con IA en producción y un responsable de punta a punta.",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "cookiePolicy": "Política de cookies",
+    "cookieSettings": "Configurar cookies"
   },
   "social": {
     "linkedin": "LinkedIn de Lucho",
     "github": "GitHub de Lucho",
     "tiktok": "TikTok de Lucho",
     "amazon": "Lucho en Amazon (autor)"
+  },
+  "cookies": {
+    "policyLink": "Política de cookies",
+    "alwaysOn": "Siempre activas",
+    "gpc": "Detectamos la señal Global Privacy Control de tu navegador: nunca vendemos ni compartimos tus datos y las cookies de marketing quedan desactivadas.",
+    "banner": {
+      "label": "Aviso de cookies",
+      "title": "Tu privacidad, tu decisión",
+      "text": "Uso solo el almacenamiento necesario para que el sitio funcione y recuerde tu idioma. Cualquier cookie de analítica o marketing queda bloqueada hasta que la aceptes. Puedes aceptar, rechazar o elegir por categoría, y cambiar de opinión cuando quieras. Más detalles en la"
+    },
+    "settings": {
+      "title": "Configurar cookies",
+      "intro": "Elige qué categorías permites. Las necesarias no se pueden desactivar porque sin ellas el sitio no funciona. Tu elección se guarda 12 meses. Más detalles en la"
+    },
+    "categories": {
+      "necessary": {
+        "name": "Necesarias",
+        "description": "Guardan tu idioma y esta misma elección de cookies. No te rastrean ni se comparten con nadie."
+      },
+      "preferences": {
+        "name": "Preferencias",
+        "description": "Recuerdan ajustes opcionales de la experiencia. Hoy no se usa ninguna."
+      },
+      "analytics": {
+        "name": "Analítica",
+        "description": "Medirían de forma agregada cómo se usa el sitio para mejorarlo. Hoy no se usa ninguna."
+      },
+      "marketing": {
+        "name": "Marketing",
+        "description": "Permitirían mostrar publicidad o medir campañas, incluso entre sitios. Hoy no se usa ninguna."
+      }
+    },
+    "actions": {
+      "accept": "Aceptar todas",
+      "reject": "Rechazar todas",
+      "settings": "Configurar",
+      "save": "Guardar selección",
+      "close": "Cerrar"
+    }
   }
 }

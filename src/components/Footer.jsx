@@ -1,6 +1,8 @@
 import { BookOpen, Github, Linkedin } from "lucide-react";
 import { AMAZON_AUTHOR_URL } from "../sections/Books";
 import { useTranslation } from "react-i18next";
+import { POLICY_PATH } from "./CookieConsent";
+import { openCookieSettings } from "../consent/consent";
 
 const Social = {
   Linkedin: (props) => (
@@ -84,7 +86,19 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="py-4">
+        <div className="flex flex-col items-center gap-3 py-4 sm:flex-row sm:justify-between">
+          <nav aria-label={t("footer.cookiePolicy")} className="flex items-center gap-4 text-xs">
+            <a href={POLICY_PATH} className="text-slate-400 underline-offset-2 hover:text-white hover:underline">
+              {t("footer.cookiePolicy")}
+            </a>
+            <button
+              type="button"
+              onClick={openCookieSettings}
+              className="text-slate-400 underline-offset-2 hover:text-white hover:underline"
+            >
+              {t("footer.cookieSettings")}
+            </button>
+          </nav>
           <p className="text-center text-xs text-slate-400">
             &copy; {year} Lucho Web · {t("footer.rights")}
           </p>

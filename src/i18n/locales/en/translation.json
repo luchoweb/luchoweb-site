@@ -35,12 +35,24 @@
     "secondaryCta": "See how I work",
     "imageAlt": "Portrait of Lucho, technical and product leader",
     "certsLabel": "Certifications",
-    "certs": ["Software Project Leader Professional Certification (SPLPC™) · Certiprof", "Scrum Foundation Professional Certificate (SFPC™) · Certiprof"],
+    "certs": [
+      "Software Project Leader Professional Certification (SPLPC™) · Certiprof",
+      "Scrum Foundation Professional Certificate (SFPC™) · Certiprof"
+    ],
     "proofLabel": "At a glance",
     "proof": [
-      { "value": "{{years}}+", "label": "years building and leading software" },
-      { "value": "AI", "label": "in production, not in demos" },
-      { "value": "1", "label": "person accountable end to end: idea, team and delivery" }
+      {
+        "value": "{{years}}+",
+        "label": "years building and leading software"
+      },
+      {
+        "value": "AI",
+        "label": "in production, not in demos"
+      },
+      {
+        "value": "1",
+        "label": "person accountable end to end: idea, team and delivery"
+      }
     ]
   },
   "shift": {
@@ -48,9 +60,19 @@
     "title": "AI isn't the product. The solved problem is.",
     "intro": "Anyone can wire an AI model into an app. The hard part is deciding what to build, what to leave out, and how to reach production with the team and budget you actually have.",
     "toolsLabel": "The means",
-    "tools": ["AI models and agents", "Code and architecture", "Cloud and automation", "Data and integrations"],
+    "tools": [
+      "AI models and agents",
+      "Code and architecture",
+      "Cloud and automation",
+      "Data and integrations"
+    ],
     "outcomeLabel": "What I actually deliver",
-    "outcome": ["A real problem, solved", "A product in users' hands", "A focused, unblocked team", "Timeline and budget under control"]
+    "outcome": [
+      "A real problem, solved",
+      "A product in users' hands",
+      "A focused, unblocked team",
+      "Timeline and budget under control"
+    ]
   },
   "value": {
     "eyebrow": "Why me",
@@ -107,10 +129,22 @@
     "title": "A demo impresses. A product in production delivers.",
     "subtitle": "The gap between an AI experiment and a reliable product lies in everything the demo doesn't show. That's what I take care of.",
     "items": [
-      { "title": "Measurable quality", "desc": "Evals and test cases that tell you whether the AI is getting it right, before and after every change." },
-      { "title": "Costs under control", "desc": "The right model for each task and usage that's tracked, so the product stays profitable." },
-      { "title": "Security and data", "desc": "Protected data, clear permissions and well-defined limits on what the AI is allowed to do." },
-      { "title": "Humans in the loop", "desc": "AI assists and automates; critical decisions still have a human owner." }
+      {
+        "title": "Measurable quality",
+        "desc": "Evals and test cases that tell you whether the AI is getting it right, before and after every change."
+      },
+      {
+        "title": "Costs under control",
+        "desc": "The right model for each task and usage that's tracked, so the product stays profitable."
+      },
+      {
+        "title": "Security and data",
+        "desc": "Protected data, clear permissions and well-defined limits on what the AI is allowed to do."
+      },
+      {
+        "title": "Humans in the loop",
+        "desc": "AI assists and automates; critical decisions still have a human owner."
+      }
     ]
   },
   "fit": {
@@ -127,9 +161,15 @@
     "title": "What I've learned, also in writing",
     "subtitle": "Books published on Amazon: two about using AI to get real results (in Spanish), and a guide to understanding the programmers in your life.",
     "items": [
-      { "title": "IA que factura" },
-      { "title": "Potencia tu talento con IA" },
-      { "title": "Understanding your programmer" }
+      {
+        "title": "IA que factura"
+      },
+      {
+        "title": "Potencia tu talento con IA"
+      },
+      {
+        "title": "Understanding your programmer"
+      }
     ],
     "byline": "View on Amazon",
     "cta": "See my Amazon author page"
@@ -165,12 +205,53 @@
   },
   "footer": {
     "tagline": "Ideas turned into real products, with AI in production and one person accountable end to end.",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "cookiePolicy": "Cookie policy",
+    "cookieSettings": "Cookie settings"
   },
   "social": {
     "linkedin": "Lucho on LinkedIn",
     "github": "Lucho on GitHub",
     "tiktok": "Lucho on TikTok",
     "amazon": "Lucho on Amazon (author)"
+  },
+  "cookies": {
+    "policyLink": "Cookie policy",
+    "alwaysOn": "Always on",
+    "gpc": "We detected your browser's Global Privacy Control signal: we never sell or share your data, and marketing cookies stay off.",
+    "banner": {
+      "label": "Cookie notice",
+      "title": "Your privacy, your call",
+      "text": "I only use the storage the site needs to work and to remember your language. Any analytics or marketing cookie stays blocked until you accept it. You can accept, reject or choose by category, and change your mind any time. More in the"
+    },
+    "settings": {
+      "title": "Cookie settings",
+      "intro": "Choose which categories you allow. Necessary storage can't be turned off because the site doesn't work without it. Your choice is kept for 12 months. More in the"
+    },
+    "categories": {
+      "necessary": {
+        "name": "Necessary",
+        "description": "Remember your language and this cookie choice. They don't track you and aren't shared with anyone."
+      },
+      "preferences": {
+        "name": "Preferences",
+        "description": "Would remember optional experience settings. None in use today."
+      },
+      "analytics": {
+        "name": "Analytics",
+        "description": "Would measure, in aggregate, how the site is used so it can be improved. None in use today."
+      },
+      "marketing": {
+        "name": "Marketing",
+        "description": "Would allow ads or campaign measurement, including across sites. None in use today."
+      }
+    },
+    "actions": {
+      "accept": "Accept all",
+      "reject": "Reject all",
+      "settings": "Customize",
+      "save": "Save choices",
+      "close": "Close"
+    }
   }
 }

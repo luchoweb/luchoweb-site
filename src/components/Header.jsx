@@ -22,7 +22,7 @@ function useScrolled(threshold = 8) {
   return scrolled;
 }
 
-export default function Header() {
+export default function Header({ base = "" }) {
   const { t } = useTranslation();
   const scrolled = useScrolled();
   const [open, setOpen] = useState(false);
@@ -87,7 +87,7 @@ export default function Header() {
       </a>
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
-          <a href="#home" className="rounded-md font-mono text-sm tracking-tight text-slate-100">
+          <a href={`${base}#home`} className="rounded-md font-mono text-sm tracking-tight text-slate-100">
             {t("logo")}
           </a>
 
@@ -95,7 +95,7 @@ export default function Header() {
             {NAV.map((item) => (
               <a
                 key={item.href}
-                href={item.href}
+                href={`${base}${item.href}`}
                 className="rounded-md px-3 py-2 text-sm text-slate-300 transition hover:bg-white/10 hover:text-white"
               >
                 {t(`nav.${item.key}`)}
@@ -106,7 +106,7 @@ export default function Header() {
           <div className="flex items-center gap-2">
             <LanguageSwitch />
             <a
-              href="#contact"
+              href={`${base}#contact`}
               className="hidden rounded-lg bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 sm:inline-flex"
             >
               {t("cta.letsTalk")}
@@ -167,7 +167,7 @@ export default function Header() {
             {NAV.map((item) => (
               <a
                 key={item.href}
-                href={item.href}
+                href={`${base}${item.href}`}
                 onClick={() => setOpen(false)}
                 className="block rounded-lg px-3 py-3 text-base text-slate-200 hover:bg-white/10"
               >
@@ -175,7 +175,7 @@ export default function Header() {
               </a>
             ))}
             <a
-              href="#contact"
+              href={`${base}#contact`}
               onClick={() => setOpen(false)}
               className="mt-3 block rounded-lg bg-cyan-300 px-3 py-3 text-center text-base font-semibold text-slate-950 hover:bg-cyan-200"
             >
