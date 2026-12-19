@@ -2,7 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import SectionHeading from "../components/SectionHeading";
 
-export const AMAZON_AUTHOR_URL = "https://www.amazon.com/author/luchoweb";
+export const AMAZON_AUTHOR_URL = "https://www.amazon.com/stores/author/B0DFHNHDLQ/allbooks";
 
 // Order matches books.items in the translation files.
 const BOOKS = [
