@@ -159,20 +159,43 @@
   "books": {
     "eyebrow": "Books",
     "title": "What I've learned, also in writing",
-    "subtitle": "Books published on Amazon: two about using AI to get real results (in Spanish), and a guide to understanding the programmers in your life.",
+    "subtitle": "Six books on Amazon about applied AI, Git, business, personal finance and understanding the programmers in your life. Most are in Spanish.",
     "items": [
       {
-        "title": "IA que factura"
+        "tag": "Git + Claude Code",
+        "title": "¿Git murió en tiempos de la IA?",
+        "desc": "How to set up your repository so Claude Code creates branches, commits, PRs and hotfixes for you."
       },
       {
-        "title": "Potencia tu talento con IA"
+        "tag": "Applied AI",
+        "title": "No es la flecha, es el indio",
+        "desc": "AI multiplies what you know… and also what you don't."
       },
       {
-        "title": "Understanding your programmer"
+        "tag": "Personal finance",
+        "title": "La carrera de la rata en tiempos de IA",
+        "desc": "AI tools to control your spending, get out of debt and win back your time."
+      },
+      {
+        "tag": "AI business",
+        "title": "IA que factura",
+        "desc": "12 businesses, prompts and tools for programmers and IT folks."
+      },
+      {
+        "tag": "Productivity",
+        "title": "Potencia tu talento con IA",
+        "desc": "How to build in weeks what used to take years, with Claude Code."
+      },
+      {
+        "tag": "Relationships",
+        "title": "Understanding your programmer",
+        "desc": "How they think, why they talk like that, and how to get along with someone who solves problems with code all day."
       }
     ],
     "byline": "View on Amazon",
-    "cta": "See my Amazon author page"
+    "cta": "See my Amazon author page",
+    "new": "New",
+    "language": "Language"
   },
   "contact": {
     "eyebrow": "Contact",
