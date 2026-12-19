@@ -12,9 +12,10 @@ const BOOKS = [
   { cover: "/books/ia-que-factura.webp", href: "https://a.co/d/00NcNk6a", lang: "ES", glow: "bg-violet-500/25" },
   { cover: "/books/potencia-tu-talento-con-ia.webp", href: "https://a.co/d/0eTHMyhb", lang: "ES", glow: "bg-amber-500/20" },
   {
-    cover: "/books/understanding-your-programmer.webp",
+    // Edition shown follows the site language.
+    cover: { en: "/books/understanding-your-programmer.webp", es: "/books/entiende-a-tu-amigo-programador.webp" },
     href: { en: "https://www.amazon.com/-/en/dp/B0HSS5Y3D8/ref=luchoweb", es: "https://a.co/d/08X476mk" },
-    lang: "EN · ES",
+    lang: { en: "EN", es: "ES" },
     glow: "bg-orange-400/25",
   },
 ];
@@ -49,7 +50,8 @@ export default function Books() {
         <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-3 lg:gap-x-8 lg:gap-y-14">
           {items.map((item, i) => {
             const book = BOOKS[i];
-            const href = typeof book.href === "string" ? book.href : book.href[uiLang];
+            const pick = (v) => (typeof v === "string" ? v : v[uiLang]);
+            const href = pick(book.href);
             return (
               <li key={item.title}>
                 <a
@@ -65,7 +67,7 @@ export default function Books() {
                     />
                     <span className="absolute left-3 top-3 z-10 rounded-md border border-white/15 bg-slate-950/60 px-1.5 py-0.5 text-[10px] font-semibold tracking-wider text-slate-300">
                       <span className="sr-only">{t("books.language")}: </span>
-                      {book.lang}
+                      {pick(book.lang)}
                     </span>
                     {book.isNew && (
                       <span className="absolute right-3 top-3 z-10 rounded-full bg-cyan-300 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-slate-950">
@@ -74,7 +76,7 @@ export default function Books() {
                     )}
                     <div className="relative mx-auto max-w-[220px] transition duration-300 group-hover:-translate-y-1.5 motion-reduce:group-hover:translate-y-0">
                       <img
-                        src={book.cover}
+                        src={pick(book.cover)}
                         alt=""
                         width="600"
                         height="960"
