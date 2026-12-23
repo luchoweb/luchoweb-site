@@ -6,7 +6,7 @@ import Footer from "./components/Footer";
 import CookieConsent from "./components/CookieConsent";
 import CookiePolicy from "./pages/CookiePolicy";
 
-import "@fontsource-variable/inter";
+import "@fontsource-variable/archivo/wdth.css";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(

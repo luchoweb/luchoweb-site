@@ -1,107 +1,61 @@
-import { Check, Mail, PhoneCall } from "lucide-react";
+import { Mail, PhoneCall } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import ButtonLink from "../components/ButtonLink";
 import SectionHeading from "../components/SectionHeading";
-
-const PHONE_E164 = "573246802829";
-const PHONE_DISPLAY = "+57 324 680 2829";
-const EMAIL = "luchoweb.dev@gmail.com";
-
-const WhatsAppIcon = (props) => (
-  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" {...props}>
-    <path
-      d="M12 2a9 9 0 019 9 9 9 0 01-13.2 7.8L4 21l2.2-3.8A9 9 0 0112 2z"
-      stroke="currentColor"
-      strokeWidth="1.5"
-    />
-    <path
-      d="M9.5 8.5c0 1.8 2.3 4 3.5 4.5.6.3 1 .3 1.5 0l1-.6c.2-.1.5 0 .6.2l.7 1.1c.1.2 0 .6-.2.8-.8.7-2 1.2-3.3.9-2-.4-4.5-2.8-5-4.8-.3-1.2.2-2.4.9-3.3.2-.2.5-.3.8-.2l1.1.7c.2.1.3.4.2.6l-.6 1c-.3.5-.3.9 0 1.5z"
-      fill="currentColor"
-    />
-  </svg>
-);
+import { WhatsAppIcon } from "../components/icons";
+import { EMAIL, mailtoUrl, PHONE_DISPLAY, PHONE_E164, whatsappUrl } from "../config/site";
 
 export default function Contact() {
   const { t } = useTranslation();
   const points = t("contact.points", { returnObjects: true });
 
-  const channels = [
-    {
-      key: "whatsapp",
-      Icon: WhatsAppIcon,
-      href: `https://wa.me/${PHONE_E164}?text=${encodeURIComponent(t("contact.whatsapp.prefilled"))}`,
-      label: `${t("contact.whatsapp.cta")} ${PHONE_DISPLAY}`,
-      external: true,
-      primary: true,
-    },
+  const alternatives = [
     {
       key: "email",
       Icon: Mail,
-      href: `mailto:${EMAIL}?subject=${encodeURIComponent(t("contact.email.subject"))}&body=${encodeURIComponent(t("contact.email.body"))}`,
-      label: t("contact.email.cta"),
+      href: mailtoUrl(t("contact.email.subject"), t("contact.email.body")),
+      value: EMAIL,
     },
-    {
-      key: "call",
-      Icon: PhoneCall,
-      href: `tel:+${PHONE_E164}`,
-      label: `${t("contact.call.cta")} ${PHONE_DISPLAY}`,
-    },
+    { key: "call", Icon: PhoneCall, href: `tel:+${PHONE_E164}`, value: PHONE_DISPLAY },
   ];
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="relative scroll-mt-20 py-20 sm:py-28">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-10 mx-auto h-64 w-64 rounded-full bg-cyan-500/10 blur-3xl"
-      />
+    <section id="contact" aria-labelledby="contact-title" className="scroll-mt-16 py-20 sm:py-28">
+      <div className="mx-auto grid max-w-6xl gap-x-12 gap-y-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+        <div className="lg:col-span-7">
+          <SectionHeading id="contact-title" title={t("contact.title")} subtitle={t("contact.subtitle")} />
+          <ul className="mt-8 list-disc space-y-2 pl-5 leading-relaxed text-slate-300 marker:text-cyan-300">
+            {points.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        </div>
 
-      <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          id="contact-title"
-          eyebrow={t("contact.eyebrow")}
-          title={t("contact.title")}
-          subtitle={t("contact.subtitle")}
-          center
-        />
-
-        <ul className="grid gap-5 md:grid-cols-3">
-          {channels.map(({ key, Icon, href, label, external, primary }) => (
-            <li
-              key={key}
-              className={[
-                "flex flex-col justify-between rounded-2xl border p-6",
-                primary ? "border-cyan-300/40 bg-cyan-300/[0.06]" : "border-white/10 bg-slate-900/50",
-              ].join(" ")}
-            >
-              <div>
-                <Icon className="h-6 w-6 text-cyan-300" aria-hidden="true" />
-                <h3 className="mt-4 font-semibold text-white">{t(`contact.${key}.title`)}</h3>
-                <p className="mt-1 text-sm text-slate-300">{t(`contact.${key}.desc`)}</p>
-              </div>
-              <a
-                href={href}
-                {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className={[
-                  "mt-6 inline-flex w-full items-center justify-center rounded-xl px-4 py-3 text-sm font-semibold transition",
-                  primary
-                    ? "bg-cyan-300 text-slate-950 hover:bg-cyan-200"
-                    : "border border-white/15 text-slate-100 hover:bg-white/10",
-                ].join(" ")}
-              >
-                {label}
-                {external && <span className="sr-only"> {t("contact.newTab")}</span>}
-              </a>
-            </li>
-          ))}
-        </ul>
-
-        <ul className="mt-10 flex flex-col items-center justify-center gap-x-8 gap-y-3 sm:flex-row sm:flex-wrap">
-          {points.map((text) => (
-            <li key={text} className="flex items-center gap-2 text-sm text-slate-300">
-              <Check className="h-4 w-4 shrink-0 text-cyan-300" aria-hidden="true" />
-              {text}
-            </li>
-          ))}
-        </ul>
+        <div className="lg:col-span-5 lg:pt-3">
+          <ButtonLink
+            href={whatsappUrl(t("contact.whatsapp.prefilled"))}
+            newTabLabel={t("newTab")}
+            className="w-full py-4 text-lg"
+          >
+            <WhatsAppIcon className="h-6 w-6" />
+            {t("cta.whatsapp")}
+          </ButtonLink>
+          <ul className="mt-6 divide-y divide-white/15 border-y border-white/15">
+            {alternatives.map(({ key, Icon, href, value }) => (
+              <li key={key}>
+                <a href={href} className="group flex items-center gap-4 py-4">
+                  <Icon className="h-5 w-5 shrink-0 text-cyan-300" aria-hidden="true" />
+                  <span className="min-w-0">
+                    <span className="block text-sm text-slate-400">{t(`contact.${key}.label`)}</span>
+                    <span className="block break-words font-medium text-white underline-offset-4 group-hover:underline">
+                      {value}
+                    </span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

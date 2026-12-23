@@ -2,13 +2,13 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Menu, X } from "lucide-react";
 import LanguageSwitch from "./LanguageSwitch";
+import Logo from "./Logo";
 
 const NAV = [
-  { key: "value", href: "#value" },
+  { key: "services", href: "#services" },
   { key: "process", href: "#process" },
-  { key: "production", href: "#production" },
+  { key: "about", href: "#about" },
   { key: "books", href: "#books" },
-  { key: "contact", href: "#contact" },
 ];
 
 function useScrolled(threshold = 8) {
@@ -73,9 +73,9 @@ export default function Header({ base = "" }) {
   return (
     <header
       className={[
-        "fixed inset-x-0 top-0 z-50 transition-all duration-300",
+        "fixed inset-x-0 top-0 z-50 transition-colors duration-300",
         scrolled
-          ? "border-b border-white/10 bg-slate-950/85 backdrop-blur-xl"
+          ? "border-b border-white/10 bg-slate-950"
           : "border-b border-transparent",
       ].join(" ")}
     >
@@ -87,8 +87,8 @@ export default function Header({ base = "" }) {
       </a>
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
-          <a href={`${base}#home`} className="rounded-md font-mono text-sm tracking-tight text-slate-100">
-            {t("logo")}
+          <a href={`${base}#home`} className="rounded-md">
+            <Logo />
           </a>
 
           <nav aria-label={t("nav.label")} className="hidden items-center gap-1 lg:flex">
@@ -107,7 +107,7 @@ export default function Header({ base = "" }) {
             <LanguageSwitch />
             <a
               href={`${base}#contact`}
-              className="hidden rounded-lg bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 sm:inline-flex"
+              className="hidden rounded-md bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 sm:inline-flex"
             >
               {t("cta.letsTalk")}
             </a>
@@ -117,7 +117,7 @@ export default function Header({ base = "" }) {
               aria-expanded={open}
               aria-controls="mobile-menu"
               onClick={() => setOpen(true)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-slate-200 hover:bg-white/10 lg:hidden"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/15 text-slate-200 hover:bg-white/10 lg:hidden"
             >
               <span className="sr-only">{t("menu.open")}</span>
               <Menu className="h-5 w-5" aria-hidden="true" />
@@ -157,7 +157,7 @@ export default function Header({ base = "" }) {
               ref={closeRef}
               type="button"
               onClick={close}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-slate-300 hover:bg-white/10"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-white/15 text-slate-300 hover:bg-white/10"
             >
               <span className="sr-only">{t("menu.close")}</span>
               <X className="h-5 w-5" aria-hidden="true" />

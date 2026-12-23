@@ -1,17 +1,16 @@
 {
-  "logo": "<LuchoWeb />",
   "skip": "Saltar al contenido",
+  "newTab": "(se abre en una pestaña nueva)",
   "meta": {
-    "title": "Lucho Web | Líder técnico que lleva la IA a producción",
-    "description": "Convierto ideas en productos reales en poco tiempo. Líder técnico con IA en producción: resuelvo el problema de fondo y gestiono equipo, recursos y tiempos para que el producto salga."
+    "title": "Automatización con IA para empresas | Lucho Web",
+    "description": "Automatizo procesos y construyo productos con IA para empresas y emprendimientos que quieren avanzar más rápido y reducir costos. Cuéntame tu caso."
   },
   "nav": {
     "label": "Navegación principal",
-    "value": "Por qué yo",
+    "services": "En qué ayudo",
     "process": "Cómo trabajo",
-    "production": "IA en producción",
-    "books": "Libros",
-    "contact": "Contacto"
+    "about": "Quién soy",
+    "books": "Libros"
   },
   "lang": {
     "label": "Idioma",
@@ -19,7 +18,8 @@
     "en": "English"
   },
   "cta": {
-    "letsTalk": "Hablemos"
+    "letsTalk": "Hablemos",
+    "whatsapp": "Escríbeme por WhatsApp"
   },
   "menu": {
     "title": "Menú",
@@ -27,207 +27,132 @@
     "close": "Cerrar menú"
   },
   "hero": {
-    "eyebrow": "Líder técnico · IA en producción · {{years}} años construyendo software",
-    "title": "Convierto ideas en productos reales.",
-    "titleAccent": "En semanas, no en trimestres.",
-    "subtitle": "Ya he puesto IA en producción, con usuarios reales. Pero la IA y el código son solo mis herramientas: lo que me hace la opción correcta es entender el problema de fondo y gestionar equipo, recursos y tiempos para que el producto salga.",
-    "primaryCta": "Cuéntame tu reto",
-    "secondaryCta": "Ver cómo trabajo",
-    "imageAlt": "Retrato de Lucho, líder técnico y de producto",
-    "certsLabel": "Certificaciones",
-    "certs": [
-      "Software Project Leader Professional Certification (SPLPC™) · Certiprof",
-      "Scrum Foundation Professional Certificate (SFPC™) · Certiprof"
-    ],
-    "proofLabel": "En resumen",
-    "proof": [
-      {
-        "value": "{{years}}+",
-        "label": "años construyendo y liderando software"
-      },
-      {
-        "value": "IA",
-        "label": "en producción, no en demos"
-      },
-      {
-        "value": "1",
-        "label": "responsable de punta a punta: idea, equipo y entrega"
-      }
+    "title": "Más agilidad y menos costos para tu empresa, con IA.",
+    "subtitle": "Automatizo procesos y construyo productos con inteligencia artificial para empresas y emprendimientos. Tu equipo recupera horas y tú lanzas en semanas, sin montar un área de tecnología.",
+    "secondaryCta": "Ver en qué te ayudo",
+    "imageAlt": "Lucho saludando a la cámara",
+    "facts": [
+      "{{years}} años construyendo y liderando software",
+      "IA en producción, con usuarios reales",
+      "Un solo responsable de principio a fin"
     ]
   },
-  "shift": {
-    "eyebrow": "Mi enfoque",
-    "title": "La IA no es el producto. El problema resuelto sí.",
-    "intro": "Cualquiera puede conectar un modelo de IA a una app. Lo difícil es decidir qué construir, qué dejar por fuera y cómo llegar a producción con el equipo y el presupuesto que existen.",
-    "toolsLabel": "Los medios",
-    "tools": [
-      "Modelos de IA y agentes",
-      "Código y arquitectura",
-      "Nube y automatización",
-      "Datos e integraciones"
-    ],
-    "outcomeLabel": "Lo que realmente entrego",
-    "outcome": [
-      "Un problema real resuelto",
-      "Un producto en manos de usuarios",
-      "Un equipo enfocado y sin bloqueos",
-      "Tiempos y presupuesto bajo control"
-    ]
-  },
-  "value": {
-    "eyebrow": "Por qué yo",
-    "title": "Lo que me hace la opción ideal",
-    "subtitle": "Cuatro cosas que normalmente necesitas de personas distintas, en un solo responsable.",
-    "items": {
-      "production": {
-        "title": "IA que ya está en producción",
-        "desc": "No hablo de IA desde la teoría. He llevado soluciones con IA a producción, con usuarios reales, costos medidos y resultados que se pueden revisar."
+  "services": {
+    "title": "Dónde la IA te ahorra tiempo y dinero",
+    "subtitle": "El ahorro suele estar en el trabajo que tu equipo repite todos los días y en lo que tarda una idea en salir al mercado.",
+    "before": "Hoy",
+    "after": "Con IA",
+    "items": [
+      {
+        "title": "Atención al cliente",
+        "before": "Tu equipo contesta las mismas preguntas una y otra vez, y los clientes esperan.",
+        "after": "Un asistente resuelve lo repetitivo a cualquier hora y le pasa a una persona lo que de verdad la necesita."
       },
-      "speed": {
-        "title": "De idea a producto, rápido",
-        "desc": "Reduzco el alcance a lo que importa, valido pronto y entrego algo usable en semanas. La velocidad sale de decidir bien, no de correr."
+      {
+        "title": "Tareas administrativas",
+        "before": "Alguien copia datos entre correos, hojas de cálculo y sistemas.",
+        "after": "Los datos se leen, se validan y se registran solos. Tu equipo revisa las excepciones."
       },
-      "problems": {
-        "title": "Problemas reales, no tecnología por moda",
-        "desc": "Empiezo por el negocio y por las personas que lo viven. Si la IA no es la respuesta, te lo digo y buscamos la que sí lo es."
+      {
+        "title": "Información y reportes",
+        "before": "Las respuestas están regadas en documentos y armar un reporte toma días.",
+        "after": "Preguntas con tus palabras y recibes la respuesta a partir de tus propios datos, con la fuente a la vista."
       },
-      "leadership": {
-        "title": "Equipos, recursos y tiempos",
-        "desc": "Armo y lidero equipos, priorizo con criterio, gestiono el presupuesto y protejo las fechas. Tú sabes en todo momento en qué va el proyecto. Con certificaciones Certiprof (SPLPC y SFPC)."
+      {
+        "title": "Productos nuevos",
+        "before": "Lanzar una idea parece exigir un equipo grande y meses de desarrollo.",
+        "after": "Un equipo pequeño que trabaja con IA te entrega una primera versión usable en semanas."
       }
-    }
+    ],
+    "promise": "¿Y si la IA no es la respuesta? Te lo digo antes de que gastes en ella."
   },
   "process": {
-    "eyebrow": "Cómo trabajo",
-    "title": "Un camino corto y claro de la idea a producción",
-    "subtitle": "Cada etapa termina con algo concreto que puedes ver, probar o decidir.",
+    "title": "Empiezas en pequeño y decides con resultados",
+    "subtitle": "Cada etapa termina con algo que puedes ver y probar. Solo avanzamos si vale la pena.",
     "steps": [
       {
-        "title": "Entender el problema",
+        "title": "Encontrar el ahorro",
         "time": "Días",
-        "desc": "Hablo con quienes viven el problema, defino qué significa éxito y qué no vamos a construir."
+        "desc": "Hablo con quienes hacen el trabajo, vemos dónde se van las horas y el dinero, y definimos la meta."
       },
       {
-        "title": "Validar la solución",
+        "title": "Probarlo",
         "time": "1–2 semanas",
-        "desc": "Un prototipo funcional con IA donde aporta valor. Decidimos con evidencia antes de invertir en grande."
+        "desc": "Construyo un prototipo que funciona. Lo pruebas antes de hacer una inversión grande."
       },
       {
-        "title": "Construir y lanzar",
+        "title": "Ponerlo a trabajar",
         "time": "Semanas",
-        "desc": "Equipo enfocado, entregas cortas y visibles. Llegamos a producción con usuarios reales."
+        "desc": "Lo integro a tu operación con entregas cortas, hasta que tu equipo o tus clientes lo usan a diario."
       },
       {
         "title": "Medir y mejorar",
         "time": "Continuo",
-        "desc": "Medimos contra el objetivo inicial, ajustamos costos y calidad, y el producto sigue mejorando."
+        "desc": "Comparamos contra la meta inicial y ajustamos la calidad y el costo."
+      }
+    ],
+    "safeguardsTitle": "Lo que cuido para que el ahorro sea real",
+    "safeguards": [
+      {
+        "title": "Costo de operación",
+        "desc": "Uso el modelo adecuado para cada tarea y mido el consumo, para que la IA no cueste más de lo que ahorra."
+      },
+      {
+        "title": "Calidad de las respuestas",
+        "desc": "Pruebo con casos reales antes y después de cada cambio."
+      },
+      {
+        "title": "Seguridad de tus datos",
+        "desc": "Permisos claros y límites definidos sobre lo que la IA puede ver y hacer."
+      },
+      {
+        "title": "Control humano",
+        "desc": "La IA hace el trabajo repetitivo. Las decisiones críticas las toma una persona."
       }
     ]
   },
-  "production": {
-    "eyebrow": "IA en producción",
-    "title": "Una demo impresiona. Un producto en producción responde.",
-    "subtitle": "La diferencia entre un experimento con IA y un producto confiable está en lo que no se ve en la demo. Eso es lo que cuido.",
-    "items": [
+  "about": {
+    "title": "Una sola persona responde por tu proyecto",
+    "body": "Soy Lucho, líder técnico con {{years}} años construyendo software. Entiendo tu negocio, armo el equipo que haga falta y cuido el presupuesto y las fechas. Siempre sabes en qué va el proyecto y a quién preguntarle.",
+    "certsTitle": "Certificaciones",
+    "certs": [
       {
-        "title": "Calidad medible",
-        "desc": "Evaluaciones y casos de prueba para saber si la IA responde bien antes y después de cada cambio."
+        "name": "Software Project Leader Professional Certification (SPLPC™)",
+        "issuer": "Certiprof"
       },
       {
-        "title": "Costos bajo control",
-        "desc": "El modelo adecuado para cada tarea y un consumo que se mide, para que el producto sea rentable."
-      },
-      {
-        "title": "Seguridad y datos",
-        "desc": "Datos protegidos, permisos claros y límites definidos sobre lo que la IA puede hacer."
-      },
-      {
-        "title": "Personas en el circuito",
-        "desc": "La IA asiste y automatiza; las decisiones críticas siguen teniendo un responsable humano."
+        "name": "Scrum Foundation Professional Certificate (SFPC™)",
+        "issuer": "Certiprof"
       }
-    ]
-  },
-  "fit": {
-    "title": "Tiene sentido que hablemos si…",
-    "items": [
-      "Tienes una idea o un proceso que quieres convertir en producto, y necesitas que salga pronto.",
-      "Ya probaste con IA, pero no pasó de la demo o no está dando resultados.",
-      "Tu equipo necesita a alguien que conecte negocio, tecnología y ejecución.",
-      "Necesitas a una persona que responda por el resultado, no solo por el código."
     ]
   },
   "books": {
-    "eyebrow": "Libros",
-    "title": "Lo que aprendí, también por escrito",
-    "subtitle": "Seis libros en Amazon sobre IA aplicada, Git, negocios, finanzas personales y cómo entender a los programadores de tu vida.",
-    "items": [
-      {
-        "tag": "Git + Claude Code",
-        "title": "¿Git murió en tiempos de la IA?",
-        "desc": "Cómo organizar tu repositorio para que Claude Code cree ramas, commits, PRs y hotfixes por ti."
-      },
-      {
-        "tag": "IA aplicada",
-        "title": "No es la flecha, es el indio",
-        "desc": "La IA multiplica lo que sabes… y también lo que no sabes."
-      },
-      {
-        "tag": "Finanzas personales",
-        "title": "La carrera de la rata en tiempos de IA",
-        "desc": "Herramientas con IA para controlar tus gastos, salir de las deudas y recuperar tu tiempo."
-      },
-      {
-        "tag": "Negocios con IA",
-        "title": "IA que factura",
-        "desc": "12 negocios, prompts y herramientas para programadores y gente de TI."
-      },
-      {
-        "tag": "Productividad",
-        "title": "Potencia tu talento con IA",
-        "desc": "Cómo construir en semanas lo que antes tomaba años, con Claude Code."
-      },
-      {
-        "tag": "Relaciones",
-        "title": "Entiende a tu amigo programador",
-        "desc": "Cómo piensa, por qué habla así y cómo llevarte bien con alguien que pasa el día resolviendo problemas con código."
-      }
-    ],
-    "byline": "Ver en Amazon",
-    "cta": "Ver mi perfil de autor en Amazon",
-    "new": "Nuevo",
-    "language": "Idioma"
+    "title": "También escribo sobre lo que hago",
+    "subtitle": "Seis libros en Amazon sobre IA aplicada, negocios, productividad y desarrollo de software.",
+    "cta": "Ver todos en Amazon"
   },
   "contact": {
-    "eyebrow": "Contacto",
-    "title": "¿Tienes una idea que debería estar en producción?",
-    "subtitle": "Cuéntame el problema, no la solución. En la primera conversación revisamos si vale la pena construirlo y cuál sería el primer paso.",
-    "call": {
-      "title": "Llamada",
-      "desc": "Para revisar tu caso ahora mismo.",
-      "cta": "Llamar al"
-    },
+    "title": "Cuéntame qué te está quitando tiempo o dinero",
+    "subtitle": "En la primera conversación vemos si la IA puede ayudarte y cuál sería el primer paso.",
     "whatsapp": {
-      "title": "WhatsApp",
-      "desc": "Un mensaje corto para empezar la conversación.",
-      "cta": "Escribir al",
-      "prefilled": "Hola Lucho, tengo una idea que quiero llevar a producción y me gustaría conversar."
+      "prefilled": "Hola Lucho, quiero ahorrar tiempo y costos en mi empresa con IA. Te cuento mi caso: "
     },
     "email": {
-      "title": "Correo",
-      "desc": "Si prefieres contarme el contexto con calma.",
-      "cta": "Escribir un correo",
-      "subject": "Idea para llevar a producción",
-      "body": "Hola Lucho,\n\nEl problema que quiero resolver es...\n\nHoy lo estamos manejando así...\n\nMe gustaría tenerlo listo para..."
+      "label": "Correo",
+      "subject": "Quiero ahorrar tiempo y costos con IA",
+      "body": "Hola Lucho,\n\nMi empresa se dedica a...\n\nLo que más tiempo o dinero nos quita es...\n\nHoy lo hacemos así..."
+    },
+    "call": {
+      "label": "Teléfono"
     },
     "points": [
       "Respondo en menos de 24 horas hábiles.",
-      "La primera conversación es sobre tu problema, no sobre mis servicios.",
+      "Hablamos de tu problema, sin tecnicismos.",
       "Si no vale la pena construirlo, te lo digo."
-    ],
-    "newTab": "(se abre en una pestaña nueva)"
+    ]
   },
   "footer": {
-    "tagline": "Ideas convertidas en productos reales, con IA en producción y un responsable de punta a punta.",
+    "tagline": "Automatización y productos con IA para empresas y emprendimientos.",
     "rights": "Todos los derechos reservados.",
     "cookiePolicy": "Política de cookies",
     "cookieSettings": "Configurar cookies"

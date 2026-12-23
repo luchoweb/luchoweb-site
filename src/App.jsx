@@ -1,10 +1,8 @@
 import Header from "./components/Header";
 import Hero from "./sections/Hero";
-import Shift from "./sections/Shift";
-import Value from "./sections/Value";
+import Services from "./sections/Services";
 import Process from "./sections/Process";
-import Production from "./sections/Production";
-import Books from "./sections/Books";
+import About from "./sections/About";
 import Contact from "./sections/Contact";
 import Footer from "./components/Footer";
 import CookieConsent from "./components/CookieConsent";
@@ -15,11 +13,9 @@ export default function App() {
       <Header />
       <main id="main" tabIndex={-1} className="outline-none">
         <Hero />
-        <Shift />
-        <Value />
+        <Services />
         <Process />
-        <Production />
-        <Books />
+        <About />
         <Contact />
       </main>
       <Footer />

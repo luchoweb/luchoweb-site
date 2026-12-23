@@ -1,17 +1,16 @@
 {
-  "logo": "<LuchoWeb />",
   "skip": "Skip to content",
+  "newTab": "(opens in a new tab)",
   "meta": {
-    "title": "Lucho Web | Technical leader who takes AI to production",
-    "description": "I turn ideas into real products, fast. A technical leader with AI in production: I solve the underlying problem and manage the team, budget and timeline so the product actually ships."
+    "title": "AI automation for businesses | Lucho Web",
+    "description": "I automate processes and build AI products for companies and startups that want to move faster and cut costs. Tell me about your case."
   },
   "nav": {
     "label": "Main navigation",
-    "value": "Why me",
+    "services": "How I help",
     "process": "How I work",
-    "production": "AI in production",
-    "books": "Books",
-    "contact": "Contact"
+    "about": "About me",
+    "books": "Books"
   },
   "lang": {
     "label": "Language",
@@ -19,7 +18,8 @@
     "en": "English"
   },
   "cta": {
-    "letsTalk": "Let's talk"
+    "letsTalk": "Let's talk",
+    "whatsapp": "Message me on WhatsApp"
   },
   "menu": {
     "title": "Menu",
@@ -27,207 +27,132 @@
     "close": "Close menu"
   },
   "hero": {
-    "eyebrow": "Technical leader · AI in production · {{years}} years building software",
-    "title": "I turn ideas into real products.",
-    "titleAccent": "In weeks, not quarters.",
-    "subtitle": "I've already shipped AI to production, in front of real users. But AI and code are just my tools. What makes me the right call is getting to the root of the problem and managing the team, budget and timeline so the product actually ships.",
-    "primaryCta": "Tell me about your challenge",
-    "secondaryCta": "See how I work",
-    "imageAlt": "Portrait of Lucho, technical and product leader",
-    "certsLabel": "Certifications",
-    "certs": [
-      "Software Project Leader Professional Certification (SPLPC™) · Certiprof",
-      "Scrum Foundation Professional Certificate (SFPC™) · Certiprof"
-    ],
-    "proofLabel": "At a glance",
-    "proof": [
-      {
-        "value": "{{years}}+",
-        "label": "years building and leading software"
-      },
-      {
-        "value": "AI",
-        "label": "in production, not in demos"
-      },
-      {
-        "value": "1",
-        "label": "person accountable end to end: idea, team and delivery"
-      }
+    "title": "A faster business with lower costs, using AI.",
+    "subtitle": "I automate processes and build AI products for companies and startups. Your team gets hours back and you launch in weeks, without setting up a tech department.",
+    "secondaryCta": "See how I can help",
+    "imageAlt": "Lucho waving at the camera",
+    "facts": [
+      "{{years}} years building and leading software",
+      "AI in production, with real users",
+      "One person accountable from start to finish"
     ]
   },
-  "shift": {
-    "eyebrow": "My approach",
-    "title": "AI isn't the product. The solved problem is.",
-    "intro": "Anyone can wire an AI model into an app. The hard part is deciding what to build, what to leave out, and how to reach production with the team and budget you actually have.",
-    "toolsLabel": "The means",
-    "tools": [
-      "AI models and agents",
-      "Code and architecture",
-      "Cloud and automation",
-      "Data and integrations"
-    ],
-    "outcomeLabel": "What I actually deliver",
-    "outcome": [
-      "A real problem, solved",
-      "A product in users' hands",
-      "A focused, unblocked team",
-      "Timeline and budget under control"
-    ]
-  },
-  "value": {
-    "eyebrow": "Why me",
-    "title": "What makes me the right fit",
-    "subtitle": "Four things you'd usually need from different people, in a single accountable lead.",
-    "items": {
-      "production": {
-        "title": "AI that's already in production",
-        "desc": "I don't talk about AI in theory. I've taken AI-powered solutions to production, with real users, measured costs and results you can review."
+  "services": {
+    "title": "Where AI saves you time and money",
+    "subtitle": "The savings are usually in the work your team repeats every day, and in how long an idea takes to reach the market.",
+    "before": "Today",
+    "after": "With AI",
+    "items": [
+      {
+        "title": "Customer service",
+        "before": "Your team answers the same questions over and over while customers wait.",
+        "after": "An assistant handles the repetitive questions at any hour and hands over to a person when one is really needed."
       },
-      "speed": {
-        "title": "From idea to product, fast",
-        "desc": "I cut scope down to what matters, validate early and deliver something usable within weeks. Speed comes from making the right calls, not from rushing."
+      {
+        "title": "Admin work",
+        "before": "Someone copies data between emails, spreadsheets and systems.",
+        "after": "Data is read, checked and recorded automatically. Your team reviews the exceptions."
       },
-      "problems": {
-        "title": "Real problems, not hype-driven tech",
-        "desc": "I start with the business and the people living the problem. If AI isn't the answer, I'll tell you, and we'll find the one that is."
+      {
+        "title": "Information and reports",
+        "before": "Answers are scattered across documents, and putting a report together takes days.",
+        "after": "You ask in your own words and get an answer from your own data, with the source in view."
       },
-      "leadership": {
-        "title": "Teams, budget and timelines",
-        "desc": "I build and lead teams, prioritize with judgment, manage the budget and protect deadlines. You always know exactly where the project stands. Certified by Certiprof (SPLPC and SFPC)."
+      {
+        "title": "New products",
+        "before": "Launching an idea seems to take a big team and months of development.",
+        "after": "A small team that works with AI gives you a usable first version in weeks."
       }
-    }
+    ],
+    "promise": "And if AI isn't the answer? I'll tell you before you spend money on it."
   },
   "process": {
-    "eyebrow": "How I work",
-    "title": "A short, clear path from idea to production",
-    "subtitle": "Every stage ends with something concrete you can see, test or decide on.",
+    "title": "Start small and decide based on results",
+    "subtitle": "Every stage ends with something you can see and try. We only move on if it's worth it.",
     "steps": [
       {
-        "title": "Understand the problem",
+        "title": "Find the savings",
         "time": "Days",
-        "desc": "I talk to the people who live the problem, define what success looks like and what we won't build."
+        "desc": "I talk to the people who do the work, we see where the hours and money go, and we set the goal."
       },
       {
-        "title": "Validate the solution",
+        "title": "Test it",
         "time": "1–2 weeks",
-        "desc": "A working prototype, with AI where it adds value. We decide on evidence before making a big investment."
+        "desc": "I build a working prototype. You try it before making a big investment."
       },
       {
-        "title": "Build and launch",
+        "title": "Put it to work",
         "time": "Weeks",
-        "desc": "A focused team with short, visible deliveries. We reach production with real users."
+        "desc": "I bring it into your operation in short deliveries, until your team or customers use it every day."
       },
       {
         "title": "Measure and improve",
         "time": "Ongoing",
-        "desc": "We measure against the original goal, tune cost and quality, and keep the product improving."
+        "desc": "We compare against the original goal and adjust quality and cost."
+      }
+    ],
+    "safeguardsTitle": "What I watch so the savings are real",
+    "safeguards": [
+      {
+        "title": "Running costs",
+        "desc": "I use the right model for each task and track usage, so the AI doesn't cost more than it saves."
+      },
+      {
+        "title": "Answer quality",
+        "desc": "I test with real cases before and after every change."
+      },
+      {
+        "title": "Your data's security",
+        "desc": "Clear permissions and defined limits on what the AI can see and do."
+      },
+      {
+        "title": "Human control",
+        "desc": "AI does the repetitive work. A person makes the critical decisions."
       }
     ]
   },
-  "production": {
-    "eyebrow": "AI in production",
-    "title": "A demo impresses. A product in production delivers.",
-    "subtitle": "The gap between an AI experiment and a reliable product lies in everything the demo doesn't show. That's what I take care of.",
-    "items": [
+  "about": {
+    "title": "One person answers for your project",
+    "body": "I'm Lucho, a technical leader with {{years}} years building software. I get to know your business, put together whatever team is needed, and look after the budget and the dates. You always know where the project stands and who to ask.",
+    "certsTitle": "Certifications",
+    "certs": [
       {
-        "title": "Measurable quality",
-        "desc": "Evals and test cases that tell you whether the AI is getting it right, before and after every change."
+        "name": "Software Project Leader Professional Certification (SPLPC™)",
+        "issuer": "Certiprof"
       },
       {
-        "title": "Costs under control",
-        "desc": "The right model for each task and usage that's tracked, so the product stays profitable."
-      },
-      {
-        "title": "Security and data",
-        "desc": "Protected data, clear permissions and well-defined limits on what the AI is allowed to do."
-      },
-      {
-        "title": "Humans in the loop",
-        "desc": "AI assists and automates; critical decisions still have a human owner."
+        "name": "Scrum Foundation Professional Certificate (SFPC™)",
+        "issuer": "Certiprof"
       }
-    ]
-  },
-  "fit": {
-    "title": "We should talk if…",
-    "items": [
-      "You have an idea or a process you want to turn into a product, and you need it shipped soon.",
-      "You've already tried AI, but it never made it past the demo or isn't delivering results.",
-      "Your team needs someone who connects business, technology and execution.",
-      "You need someone accountable for the outcome, not just the code."
     ]
   },
   "books": {
-    "eyebrow": "Books",
-    "title": "What I've learned, also in writing",
-    "subtitle": "Six books on Amazon about applied AI, Git, business, personal finance and understanding the programmers in your life. Most are in Spanish.",
-    "items": [
-      {
-        "tag": "Git + Claude Code",
-        "title": "¿Git murió en tiempos de la IA?",
-        "desc": "How to set up your repository so Claude Code creates branches, commits, PRs and hotfixes for you."
-      },
-      {
-        "tag": "Applied AI",
-        "title": "No es la flecha, es el indio",
-        "desc": "AI multiplies what you know… and also what you don't."
-      },
-      {
-        "tag": "Personal finance",
-        "title": "La carrera de la rata en tiempos de IA",
-        "desc": "AI tools to control your spending, get out of debt and win back your time."
-      },
-      {
-        "tag": "AI business",
-        "title": "IA que factura",
-        "desc": "12 businesses, prompts and tools for programmers and IT folks."
-      },
-      {
-        "tag": "Productivity",
-        "title": "Potencia tu talento con IA",
-        "desc": "How to build in weeks what used to take years, with Claude Code."
-      },
-      {
-        "tag": "Relationships",
-        "title": "Understanding your programmer",
-        "desc": "How they think, why they talk like that, and how to get along with someone who solves problems with code all day."
-      }
-    ],
-    "byline": "View on Amazon",
-    "cta": "See my Amazon author page",
-    "new": "New",
-    "language": "Language"
+    "title": "I also write about what I do",
+    "subtitle": "Six books on Amazon about applied AI, business, productivity and software development. Most are in Spanish.",
+    "cta": "See them all on Amazon"
   },
   "contact": {
-    "eyebrow": "Contact",
-    "title": "Got an idea that should already be in production?",
-    "subtitle": "Tell me about the problem, not the solution. In our first conversation, we'll figure out whether it's worth building and what the first step should be.",
-    "call": {
-      "title": "Call",
-      "desc": "To go over your case right now.",
-      "cta": "Call"
-    },
+    "title": "Tell me what's costing you time or money",
+    "subtitle": "In our first conversation we'll see whether AI can help you and what the first step would be.",
     "whatsapp": {
-      "title": "WhatsApp",
-      "desc": "A quick message to get the conversation started.",
-      "cta": "Message",
-      "prefilled": "Hi Lucho, I have an idea I'd like to take to production and would love to talk."
+      "prefilled": "Hi Lucho, I want to save time and costs in my business with AI. Here's my case: "
     },
     "email": {
-      "title": "Email",
-      "desc": "If you'd rather share the context in detail.",
-      "cta": "Send an email",
-      "subject": "Idea to take to production",
-      "body": "Hi Lucho,\n\nThe problem I want to solve is...\n\nToday we handle it by...\n\nI'd like to have it ready by..."
+      "label": "Email",
+      "subject": "I want to save time and costs with AI",
+      "body": "Hi Lucho,\n\nMy company does...\n\nWhat takes most of our time or money is...\n\nToday we handle it by..."
+    },
+    "call": {
+      "label": "Phone"
     },
     "points": [
       "I reply within one business day.",
-      "Our first conversation is about your problem, not my services.",
+      "We talk about your problem, without the jargon.",
       "If it isn't worth building, I'll tell you."
-    ],
-    "newTab": "(opens in a new tab)"
+    ]
   },
   "footer": {
-    "tagline": "Ideas turned into real products, with AI in production and one person accountable end to end.",
+    "tagline": "AI automation and products for companies and startups.",
     "rights": "All rights reserved.",
     "cookiePolicy": "Cookie policy",
     "cookieSettings": "Cookie settings"
