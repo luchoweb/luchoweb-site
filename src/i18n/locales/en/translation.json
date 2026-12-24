@@ -69,11 +69,23 @@
   },
   "projects": {
     "title": "Products I've built that you can visit",
-    "subtitle": "I made them with AI, the same way of working that lets you launch sooner and spend less.",
+    "subtitle": "I built them with AI, a clear plan and no development team. The traditional way, just one would have taken me months.",
     "items": {
-      "conta360": "Accounting and e-invoicing connected to DIAN, Colombia's tax authority. Ask for an invoice in your own words and its AI assistant drafts it for your review.",
-      "tiendecita": "Online stores for businesses that sell over WhatsApp, with no commission per sale. More than 100 stores created so far.",
-      "adminradio": "Streaming for online radio stations. AutoDJ keeps the music on air 24/7 and everything runs from one panel. I set up and manage the servers myself."
+      "conta360": {
+        "time": "1 month",
+        "scope": "for the core, mostly on Saturdays",
+        "desc": "Accounting and e-invoicing connected to DIAN, Colombia's tax authority. Ask for an invoice in your own words and its AI assistant drafts it for your review. I develop it with guidance from an accountant."
+      },
+      "tiendecita": {
+        "time": "1 weekend",
+        "scope": "to launch it, without working full days",
+        "desc": "Online stores for businesses that sell over WhatsApp, with no commission per sale. More than 100 stores created so far."
+      },
+      "adminradio": {
+        "time": "2 hours",
+        "scope": "for the website, while I worked on other things",
+        "desc": "Streaming for online radio stations. AutoDJ keeps the music on air 24/7 and everything runs from one panel. I set up and manage the servers myself."
+      }
     }
   },
   "process": {

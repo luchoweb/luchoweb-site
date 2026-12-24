@@ -24,7 +24,13 @@ export default function Projects() {
                 className="h-20 w-20 rounded-[28%]"
               />
               <h3 className="mt-6 text-2xl font-bold text-white">{name}</h3>
-              <p className="mt-3 leading-relaxed text-slate-300">{t(`projects.items.${id}`)}</p>
+              <p className="mt-4 border-l-2 border-cyan-300 pl-4">
+                <span className="display block text-3xl text-white">{t(`projects.items.${id}.time`)}</span>{" "}
+                <span className="mt-1.5 block text-sm leading-snug text-slate-300">
+                  {t(`projects.items.${id}.scope`)}
+                </span>
+              </p>
+              <p className="mt-5 leading-relaxed text-slate-300">{t(`projects.items.${id}.desc`)}</p>
               <a
                 href={`https://${domain}`}
                 target="_blank"

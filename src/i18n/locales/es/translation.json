@@ -69,11 +69,23 @@
   },
   "projects": {
     "title": "Productos que ya construí y puedes visitar",
-    "subtitle": "Los hice con IA, la misma forma de trabajar que te permite lanzar antes y gastar menos.",
+    "subtitle": "Los construí con IA, un plan claro y sin equipo de desarrollo. De la forma tradicional, uno solo me habría tomado meses.",
     "items": {
-      "conta360": "Contabilidad y facturación electrónica conectada a la DIAN. Pides una factura con tus palabras y su asistente con IA la deja lista para que la revises.",
-      "tiendecita": "Tiendas en línea para negocios que venden por WhatsApp, sin comisión por venta. Ya tiene más de 100 tiendas creadas.",
-      "adminradio": "Streaming para emisoras en línea. La música sigue al aire 24/7 con AutoDJ y todo se maneja desde un panel. Los servidores los monto y administro yo."
+      "conta360": {
+        "time": "1 mes",
+        "scope": "para la base, casi siempre los sábados",
+        "desc": "Contabilidad y facturación electrónica conectada a la DIAN. Pides una factura con tus palabras y su asistente con IA la deja lista para que la revises. Lo desarrollo con la asesoría de un contador."
+      },
+      "tiendecita": {
+        "time": "1 fin de semana",
+        "scope": "para lanzarla, sin trabajar el día completo",
+        "desc": "Tiendas en línea para negocios que venden por WhatsApp, sin comisión por venta. Ya tiene más de 100 tiendas creadas."
+      },
+      "adminradio": {
+        "time": "2 horas",
+        "scope": "para la página web, mientras ajustaba otras cosas",
+        "desc": "Streaming para emisoras en línea. La música sigue al aire 24/7 con AutoDJ y todo se maneja desde un panel. Los servidores los monto y administro yo."
+      }
     }
   },
   "process": {
