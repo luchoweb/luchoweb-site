@@ -35,7 +35,7 @@
     "facts": [
       "{{years}} años construyendo y liderando software",
       "IA en producción, con usuarios reales",
-      "Un solo responsable de principio a fin"
+      "De 3 a 5 veces más rápido en mis propios productos"
     ]
   },
   "services": {
@@ -68,8 +68,8 @@
     "promise": "¿Y si la IA no es la respuesta? Te lo digo antes de que gastes en ella."
   },
   "projects": {
-    "title": "Cinco productos que ya construí y puedes visitar",
-    "subtitle": "Los construí con IA, un plan claro y sin equipo de desarrollo. De la forma tradicional, uno solo me habría tomado meses.",
+    "title": "Cinco productos, hechos entre 3 y 5 veces más rápido",
+    "subtitle": "Es lo que estimo al comparar mis tiempos con los plazos habituales. Los construí con IA, un plan claro y sin equipo de desarrollo. Si tu proyecto lo pide, armo un equipo para avanzar en varios frentes a la vez.",
     "family": {
       "title": "Conta360 cubre el negocio completo",
       "desc": "La contabilidad, la caja y la declaración de renta, en tres productos para Colombia. Los desarrollo con la asesoría de un contador.",
@@ -79,19 +79,32 @@
         "platform": "Contabilidad, facturación electrónica y nómina conectadas a la DIAN, con un módulo de seguridad y salud en el trabajo (SG-SST). Pides una factura con tus palabras y su asistente con IA la deja lista para que la revises.",
         "pos": "Punto de venta para tiendas, restaurantes y servicios. Maneja caja, mesas e inventario, y sigue vendiendo sin internet.",
         "renta": "Prepara la declaración de renta de personas naturales con preguntas sencillas y un asistente con IA que resuelve dudas."
-      }
+      },
+      "typical": "Lo habitual: de 3 a 15 meses, solo la contabilidad"
     },
     "items": {
       "tiendecita": {
         "time": "1 fin de semana",
         "scope": "para lanzarla, sin trabajar el día completo",
-        "desc": "Tiendas en línea para negocios que venden por WhatsApp, sin comisión por venta. Ya tiene más de 100 tiendas creadas."
+        "desc": "Tiendas en línea para negocios que venden por WhatsApp, sin comisión por venta. Ya tiene más de 100 tiendas creadas.",
+        "typical": "Lo habitual: de 3 a 4 meses"
       },
       "adminradio": {
         "time": "2 horas",
         "scope": "para la página web, mientras ajustaba otras cosas",
-        "desc": "Streaming para emisoras en línea. La música sigue al aire 24/7 con AutoDJ y todo se maneja desde un panel. Los servidores los monto y administro yo."
+        "desc": "Streaming para emisoras en línea. La música sigue al aire 24/7 con AutoDJ y todo se maneja desde un panel. Los servidores los monto y administro yo.",
+        "typical": "Lo habitual: de 1 a 3 días"
       }
+    },
+    "method": {
+      "title": "Cómo calculé la velocidad",
+      "intro": "Comparé mis tiempos con los plazos que publican empresas de desarrollo y diseño para proyectos parecidos.",
+      "items": {
+        "conta360": "Conta360: un módulo contable toma de 12 a 16 semanas y un sistema a la medida, de 8 a 15 meses o más. Fuentes:",
+        "tiendecita": "Mi Tiendecita: la primera versión de una plataforma de tiendas toma de 12 a 16 semanas. Fuentes:",
+        "adminradio": "Página de AdminRadio: una página sencilla toma de 1 a 3 días. Fuente:"
+      },
+      "note": "Con los plazos más cortos, la ventaja va de unas 3 veces en Conta360 a más de 12 en Mi Tiendecita. Uso de 3 a 5 como estimación prudente. No es una garantía: depende del alcance y de qué tan clara esté la idea."
     }
   },
   "process": {

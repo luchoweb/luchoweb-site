@@ -35,7 +35,7 @@
     "facts": [
       "{{years}} years building and leading software",
       "AI in production, with real users",
-      "One person accountable from start to finish"
+      "3 to 5 times faster on my own products"
     ]
   },
   "services": {
@@ -68,8 +68,8 @@
     "promise": "And if AI isn't the answer? I'll tell you before you spend money on it."
   },
   "projects": {
-    "title": "Five products I've built that you can visit",
-    "subtitle": "I built them with AI, a clear plan and no development team. The traditional way, just one would have taken me months.",
+    "title": "Five products, built 3 to 5 times faster",
+    "subtitle": "That's my estimate from comparing my times with the usual timelines. I built them with AI, a clear plan and no development team. If your project calls for it, I put a team together to move on several fronts at once.",
     "family": {
       "title": "Conta360 covers the whole business",
       "desc": "Accounting, checkout and income tax, in three products for Colombia. I develop them with guidance from an accountant.",
@@ -79,19 +79,32 @@
         "platform": "Accounting, e-invoicing and payroll connected to DIAN, Colombia's tax authority, with a workplace health and safety module (SG-SST). Ask for an invoice in your own words and its AI assistant drafts it for your review.",
         "pos": "Point of sale for shops, restaurants and services. It handles the register, tables and inventory, and keeps selling without internet.",
         "renta": "Prepares personal income tax returns with simple questions and an AI assistant that answers questions along the way."
-      }
+      },
+      "typical": "Usual time: 3 to 15 months, for accounting alone"
     },
     "items": {
       "tiendecita": {
         "time": "1 weekend",
         "scope": "to launch it, without working full days",
-        "desc": "Online stores for businesses that sell over WhatsApp, with no commission per sale. More than 100 stores created so far."
+        "desc": "Online stores for businesses that sell over WhatsApp, with no commission per sale. More than 100 stores created so far.",
+        "typical": "Usual time: 3 to 4 months"
       },
       "adminradio": {
         "time": "2 hours",
         "scope": "for the website, while I worked on other things",
-        "desc": "Streaming for online radio stations. AutoDJ keeps the music on air 24/7 and everything runs from one panel. I set up and manage the servers myself."
+        "desc": "Streaming for online radio stations. AutoDJ keeps the music on air 24/7 and everything runs from one panel. I set up and manage the servers myself.",
+        "typical": "Usual time: 1 to 3 days"
       }
+    },
+    "method": {
+      "title": "How I worked out the speed",
+      "intro": "I compared my times with the timelines that development and design companies publish for similar projects.",
+      "items": {
+        "conta360": "Conta360: an accounting module takes 12 to 16 weeks, and a custom system 8 to 15 months or more. Sources:",
+        "tiendecita": "Mi Tiendecita: the first version of an online store platform takes 12 to 16 weeks. Sources:",
+        "adminradio": "AdminRadio website: a simple page takes 1 to 3 days. Source:"
+      },
+      "note": "Using the shortest timelines, the advantage runs from about 3 times for Conta360 to more than 12 for Mi Tiendecita. I use 3 to 5 as a cautious estimate. It isn't a guarantee: it depends on the scope and on how clear the idea is."
     }
   },
   "process": {

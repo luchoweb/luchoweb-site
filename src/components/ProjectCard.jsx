@@ -1,16 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-/** How long a project took to build, and what that time covers. */
-export function BuildTime({ time, scope }) {
-  return (
-    <p className="border-l-2 border-cyan-300 pl-4">
-      <span className="display block text-3xl text-white">{time}</span>{" "}
-      <span className="mt-1.5 block text-sm leading-snug text-slate-300">{scope}</span>
-    </p>
-  );
-}
-
 /** Logo beside the project's name, with its description, link and optional build time. */
 export default function ProjectCard({ project, description, as: Heading = "h3", children }) {
   const { t } = useTranslation();
