@@ -68,14 +68,20 @@
     "promise": "¿Y si la IA no es la respuesta? Te lo digo antes de que gastes en ella."
   },
   "projects": {
-    "title": "Productos que ya construí y puedes visitar",
+    "title": "Cinco productos que ya construí y puedes visitar",
     "subtitle": "Los construí con IA, un plan claro y sin equipo de desarrollo. De la forma tradicional, uno solo me habría tomado meses.",
+    "family": {
+      "title": "Conta360 cubre el negocio completo",
+      "desc": "La contabilidad, la caja y la declaración de renta, en tres productos para Colombia. Los desarrollo con la asesoría de un contador.",
+      "time": "1 mes",
+      "scope": "para la base de los tres, casi siempre los sábados",
+      "items": {
+        "platform": "Contabilidad, facturación electrónica y nómina conectadas a la DIAN, con un módulo de seguridad y salud en el trabajo (SG-SST). Pides una factura con tus palabras y su asistente con IA la deja lista para que la revises.",
+        "pos": "Punto de venta para tiendas, restaurantes y servicios. Maneja caja, mesas e inventario, y sigue vendiendo sin internet.",
+        "renta": "Prepara la declaración de renta de personas naturales con preguntas sencillas y un asistente con IA que resuelve dudas."
+      }
+    },
     "items": {
-      "conta360": {
-        "time": "1 mes",
-        "scope": "para la base, casi siempre los sábados",
-        "desc": "Contabilidad y facturación electrónica conectada a la DIAN. Pides una factura con tus palabras y su asistente con IA la deja lista para que la revises. Lo desarrollo con la asesoría de un contador."
-      },
       "tiendecita": {
         "time": "1 fin de semana",
         "scope": "para lanzarla, sin trabajar el día completo",

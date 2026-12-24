@@ -1,7 +1,7 @@
-import { ArrowUpRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import ProjectCard, { BuildTime } from "../components/ProjectCard";
 import SectionHeading from "../components/SectionHeading";
-import { PROJECTS } from "../content/projects";
+import { CONTA360_FAMILY, PROJECTS } from "../content/projects";
 
 export default function Projects() {
   const { t } = useTranslation();
@@ -11,36 +11,30 @@ export default function Projects() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading id="projects-title" title={t("projects.title")} subtitle={t("projects.subtitle")} />
 
-        <ul className="mt-14 grid gap-x-10 gap-y-12 md:grid-cols-3">
-          {PROJECTS.map(({ id, name, domain, logo }) => (
-            <li key={id} className="flex flex-col items-start">
-              <img
-                src={logo}
-                alt=""
-                width="192"
-                height="192"
-                loading="lazy"
-                decoding="async"
-                className="h-20 w-20 rounded-[28%]"
-              />
-              <h3 className="mt-6 text-2xl font-bold text-white">{name}</h3>
-              <p className="mt-4 border-l-2 border-cyan-300 pl-4">
-                <span className="display block text-3xl text-white">{t(`projects.items.${id}.time`)}</span>{" "}
-                <span className="mt-1.5 block text-sm leading-snug text-slate-300">
-                  {t(`projects.items.${id}.scope`)}
-                </span>
-              </p>
-              <p className="mt-5 leading-relaxed text-slate-300">{t(`projects.items.${id}.desc`)}</p>
-              <a
-                href={`https://${domain}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-auto inline-flex items-center gap-1.5 rounded-sm pt-5 font-semibold text-cyan-300 underline-offset-4 hover:underline"
-              >
-                {domain}
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                <span className="sr-only"> {t("newTab")}</span>
-              </a>
+        <div className="mt-14 grid gap-x-12 gap-y-10 border-t border-white/15 pt-10 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <h3 className="display text-balance text-2xl text-white sm:text-3xl">{t("projects.family.title")}</h3>
+            <p className="mb-6 mt-4 max-w-prose leading-relaxed text-slate-300">{t("projects.family.desc")}</p>
+            <BuildTime time={t("projects.family.time")} scope={t("projects.family.scope")} />
+          </div>
+          <ul className="space-y-8 lg:col-span-7">
+            {CONTA360_FAMILY.map((project) => (
+              <li key={project.id}>
+                <ProjectCard project={project} as="h4" description={t(`projects.family.items.${project.id}`)} />
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <ul className="mt-12 grid gap-x-12 gap-y-12 border-t border-white/15 pt-10 md:grid-cols-2">
+          {PROJECTS.map((project) => (
+            <li key={project.id}>
+              <ProjectCard project={project} description={t(`projects.items.${project.id}.desc`)}>
+                <BuildTime
+                  time={t(`projects.items.${project.id}.time`)}
+                  scope={t(`projects.items.${project.id}.scope`)}
+                />
+              </ProjectCard>
             </li>
           ))}
         </ul>

@@ -68,14 +68,20 @@
     "promise": "And if AI isn't the answer? I'll tell you before you spend money on it."
   },
   "projects": {
-    "title": "Products I've built that you can visit",
+    "title": "Five products I've built that you can visit",
     "subtitle": "I built them with AI, a clear plan and no development team. The traditional way, just one would have taken me months.",
+    "family": {
+      "title": "Conta360 covers the whole business",
+      "desc": "Accounting, checkout and income tax, in three products for Colombia. I develop them with guidance from an accountant.",
+      "time": "1 month",
+      "scope": "for the core of all three, mostly on Saturdays",
+      "items": {
+        "platform": "Accounting, e-invoicing and payroll connected to DIAN, Colombia's tax authority, with a workplace health and safety module (SG-SST). Ask for an invoice in your own words and its AI assistant drafts it for your review.",
+        "pos": "Point of sale for shops, restaurants and services. It handles the register, tables and inventory, and keeps selling without internet.",
+        "renta": "Prepares personal income tax returns with simple questions and an AI assistant that answers questions along the way."
+      }
+    },
     "items": {
-      "conta360": {
-        "time": "1 month",
-        "scope": "for the core, mostly on Saturdays",
-        "desc": "Accounting and e-invoicing connected to DIAN, Colombia's tax authority. Ask for an invoice in your own words and its AI assistant drafts it for your review. I develop it with guidance from an accountant."
-      },
       "tiendecita": {
         "time": "1 weekend",
         "scope": "to launch it, without working full days",
