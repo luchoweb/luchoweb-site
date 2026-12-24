@@ -8,6 +8,7 @@
   "nav": {
     "label": "Navegación principal",
     "services": "En qué ayudo",
+    "projects": "Proyectos",
     "process": "Cómo trabajo",
     "about": "Quién soy",
     "books": "Libros"
@@ -65,6 +66,15 @@
       }
     ],
     "promise": "¿Y si la IA no es la respuesta? Te lo digo antes de que gastes en ella."
+  },
+  "projects": {
+    "title": "Productos que ya construí y puedes visitar",
+    "subtitle": "Los hice con IA, la misma forma de trabajar que te permite lanzar antes y gastar menos.",
+    "items": {
+      "conta360": "Contabilidad y facturación electrónica conectada a la DIAN. Pides una factura con tus palabras y su asistente con IA la deja lista para que la revises.",
+      "tiendecita": "Tiendas en línea para negocios que venden por WhatsApp, sin comisión por venta. Ya tiene más de 100 tiendas creadas.",
+      "adminradio": "Streaming para emisoras en línea. La música sigue al aire 24/7 con AutoDJ y todo se maneja desde un panel. Los servidores los monto y administro yo."
+    }
   },
   "process": {
     "title": "Empiezas en pequeño y decides con resultados",

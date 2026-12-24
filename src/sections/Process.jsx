@@ -7,7 +7,7 @@ export default function Process() {
   const safeguards = t("process.safeguards", { returnObjects: true });
 
   return (
-    <section id="process" aria-labelledby="process-title" className="scroll-mt-16 py-20 sm:py-28">
+    <section id="process" aria-labelledby="process-title" className="scroll-mt-16 bg-slate-900 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading id="process-title" title={t("process.title")} subtitle={t("process.subtitle")} />
 
