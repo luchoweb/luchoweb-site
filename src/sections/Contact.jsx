@@ -20,7 +20,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="scroll-mt-16 py-20 sm:py-28">
+    <section id="contact" aria-labelledby="contact-title" className="scroll-mt-16 bg-slate-900 py-20 sm:py-28">
       <div className="mx-auto grid max-w-6xl gap-x-12 gap-y-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-7">
           <SectionHeading id="contact-title" title={t("contact.title")} subtitle={t("contact.subtitle")} />

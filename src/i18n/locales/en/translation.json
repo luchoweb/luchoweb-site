@@ -8,6 +8,7 @@
   "nav": {
     "label": "Main navigation",
     "services": "How I help",
+    "projects": "Projects",
     "process": "How I work",
     "about": "About me",
     "books": "Books"
@@ -65,6 +66,15 @@
       }
     ],
     "promise": "And if AI isn't the answer? I'll tell you before you spend money on it."
+  },
+  "projects": {
+    "title": "Products I've built that you can visit",
+    "subtitle": "I made them with AI, the same way of working that lets you launch sooner and spend less.",
+    "items": {
+      "conta360": "Accounting and e-invoicing connected to DIAN, Colombia's tax authority. Ask for an invoice in your own words and its AI assistant drafts it for your review.",
+      "tiendecita": "Online stores for businesses that sell over WhatsApp, with no commission per sale. More than 100 stores created so far.",
+      "adminradio": "Streaming for online radio stations. AutoDJ keeps the music on air 24/7 and everything runs from one panel. I set up and manage the servers myself."
+    }
   },
   "process": {
     "title": "Start small and decide based on results",

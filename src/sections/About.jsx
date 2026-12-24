@@ -8,7 +8,7 @@ export default function About() {
   const certs = t("about.certs", { returnObjects: true });
 
   return (
-    <section id="about" aria-labelledby="about-title" className="scroll-mt-16 bg-slate-900 py-20 sm:py-28">
+    <section id="about" aria-labelledby="about-title" className="scroll-mt-16 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
